@@ -33,3 +33,6 @@ PRODUCT_PACKAGES += \
 
 # Google Faceunlock
 $(call inherit-product, vendor/google/faceunlock/device.mk)
+
+# Pixel Camera
+$(call inherit-product-if-exists, vendor/google/camera/config.mk)
