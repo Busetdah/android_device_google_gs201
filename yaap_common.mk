@@ -30,3 +30,6 @@ PRODUCT_PACKAGES += \
 # Tethering
 PRODUCT_PACKAGES += \
     TetheringOverlay
+
+# Google Faceunlock
+$(call inherit-product, vendor/google/faceunlock/device.mk)
