@@ -756,7 +756,6 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set,google_displaycolor,displaycolor_platform,gs201)
 PRODUCT_PACKAGES += \
-	android.hardware.composer.hwc3-service.pixel \
 	libdisplaycolor
 
 # Storage: for factory reset protection feature
